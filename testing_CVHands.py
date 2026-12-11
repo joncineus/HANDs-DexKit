@@ -1,8 +1,15 @@
 import cv2
 import mediapipe as mp
 
+# Find another way of other mapping landmarks of the hand, or be on top of
+# using mediapipe and look the specific APIs or libraries that are depreciated
+
+# Figure out the latency issue with using computer vision, and research that 
+# Maybe after that see if the magnetometer works better to articulate the robotic hand
+# So, let's find out
+
 # Initialize MediaPipe Hands and Drawing utilities
-mp_hands = mp.solutions.hands
+mp_hands = mp.solutions.hands   # Solutions is a legacy API in mediapipe 
 mp_drawing = mp.solutions.drawing_utils
 
 ID8_IndexTip = 8
