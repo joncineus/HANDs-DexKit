@@ -35,7 +35,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="C:\Users\haljo\OneDrive\Documents\Post-Bacc 2025-2027\Research\DexKit - Robotic Control\dexenv"
+VIRTUAL_ENV="C:\Users\haljo\OneDrive\Documents\Post-Bacc 2025-2027\Research\DexKit - Robotic Control\HANDS-DexKit\dexenv"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

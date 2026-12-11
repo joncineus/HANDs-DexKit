@@ -1,5 +1,6 @@
-dexenv
+dexenv/
 .env
+.env.*
 .log
 .cache
 

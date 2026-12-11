@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=C:\Users\haljo\OneDrive\Documents\Post-Bacc 2025-2027\Research\DexKit - Robotic Control\dexenv
+set VIRTUAL_ENV=C:\Users\haljo\OneDrive\Documents\Post-Bacc 2025-2027\Research\DexKit - Robotic Control\HANDS-DexKit\dexenv
 
 if not defined PROMPT set PROMPT=$P$G
 
